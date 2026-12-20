@@ -1,0 +1,1 @@
+Joyride can now clear drawings when asked. Older captions disappear when a new one arrives, while the latest stays visible until cleared.

@@ -1,0 +1,5 @@
+Ask Joyride to open an app, scroll a page or point out a button. Start a voice session from the app, a home screen widget or Quick Settings. A pointer shows where Joyride is working.
+
+Joyride uses Android Accessibility to read screen content, tap, scroll and type on your behalf. During a session, your screen and microphone audio are shared with OpenAI. Tap Stop to end sharing. Sessions end automatically after 10 minutes.
+
+Requires an ARM64 device running Android 13 or later and a ChatGPT account with access to Skydive. Joyride is an independent experiment by fun.inc and is not affiliated with OpenAI.

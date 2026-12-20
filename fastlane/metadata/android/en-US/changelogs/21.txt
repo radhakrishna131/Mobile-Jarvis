@@ -1,0 +1,1 @@
+Fixes sign-in timeouts when you switch apps for two-factor authentication or spend longer in the browser.
